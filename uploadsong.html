@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BaoGDPS Songs Upload</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>Upload Song</h1>
+    <h3>Support type: .mp3 / .ogg / .mpeg</h3>
+    <form action="upload.php" method="POST" enctype="multipart/form-data">
+        <input type="file" name="file" accept=".mp3,.ogg,.mpeg,audio/mpeg,audio/ogg" required>
+        <br>
+        <br>
+        <button type="submit">Upload</button>
+    </form>
+<style>
+        body {
+            text-align: center;
+            background-color: gray;
+            color: white;
+            outline: 5px black;
+            font-family: 'Lato';
+        }
+        button {
+            background-color: black;
+            color: white;
+            font-family: 'Lato';
+            font-size: larger;
+            padding: 10px;
+            border-radius: 10px;
+            outline: none;
+        }
+        input {
+            background-color: black;
+            color: white;
+            font-family: 'Lato';
+            font-size: large;
+            padding: 10px;
+            border-radius: 10px;
+        }
+    </style>
+</body>
+</html>
